@@ -1,0 +1,32 @@
+Rohit Kumar
+AI/ML Engineer | Python Developer
+rohitmehra.ggh@gmail.com | +91-9893983586
+GitHub: github.com/Rohitmehraji | LinkedIn: linkedin.com/in/rohit-kumar-9a1646302
+
+SKILLS
+Python, FastAPI, LangChain, RAG Pipelines, FAISS, Hugging Face, PostgreSQL, Apache Airflow,
+REST APIs, Machine Learning, NLP, SQL, Git, Streamlit, Groq API
+
+EXPERIENCE
+
+AI/ML Intern — Badkul Technology (Mar 2024 – Aug 2024)
+- Built a RAG-based AI chatbot using LangChain, FAISS, and Groq API deployed on Streamlit
+- Reduced AI response latency by 20% by optimizing embedding chunking strategy
+- Automated document ingestion pipeline with Apache Airflow, reducing manual processing by 30%
+
+Data Engineering Intern — CEDMAP MSME (Sep 2024 – Feb 2025)
+- Designed ETL pipelines using Python and PostgreSQL for MSME client data
+- Cut document review time by 40% through automated text extraction workflows
+- Improved data accuracy by 15% via validation and deduplication scripts
+
+PROJECTS
+
+AI Chatbot (RAG + LangChain + FAISS + Groq)
+Live on Streamlit. Accepts PDF/text documents, indexes with FAISS, answers queries via Groq LLM.
+Migrated from Gemini to Groq due to quota constraints. 
+
+Student Data Analytics ETL
+End-to-end pipeline: ingestion → transformation → PostgreSQL storage → dashboard reporting.
+
+EDUCATION
+B.Tech Information Technology | Jabalpur Engineering College | 2021–2025 | CGPA: 7.08

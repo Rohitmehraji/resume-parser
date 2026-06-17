@@ -1,0 +1,15 @@
+{
+  "single_resume": {
+    "job_description": "We are looking for a Python Developer with experience in FastAPI, machine learning, SQL, Docker, and AWS. The candidate should have hands-on experience building REST APIs and deploying models to production. Knowledge of LangChain and vector databases like FAISS or Pinecone is a plus.",
+    "resume_paths": [
+      "resumes/sample_resume.txt"
+    ]
+  },
+  "multiple_resumes": {
+    "job_description": "We are looking for a Python Developer with experience in FastAPI, machine learning, SQL, Docker, and AWS. The candidate should have hands-on experience building REST APIs and deploying models to production. Knowledge of LangChain and vector databases like FAISS or Pinecone is a plus.",
+    "resume_paths": [
+      "resumes/sample_resume.txt",
+      "resumes/sample_resume2.txt"
+    ]
+  }
+}

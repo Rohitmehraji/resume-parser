@@ -1,0 +1,20 @@
+Priya Sharma
+Software Developer
+priya.sharma@email.com | Pune, India
+
+SKILLS
+Java, Spring Boot, MySQL, React, HTML, CSS, JavaScript, Git, REST APIs, Postman
+
+EXPERIENCE
+
+Junior Developer — TechSoft Solutions (Jan 2023 – Present)
+- Developed REST APIs using Spring Boot for internal HR management system
+- Worked on MySQL database design and optimization
+- Built frontend features using React and JavaScript
+
+EDUCATION
+B.E. Computer Science | Pune University | 2019–2023 | CGPA: 7.5
+
+PROJECTS
+Employee Management System — Java, Spring Boot, MySQL
+Online Quiz Platform — React, Node.js, MongoDB
